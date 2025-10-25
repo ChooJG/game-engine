@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Visual Novel</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="start-screen" class="screen">
+      <h1>나의 비주얼 노벨</h1>
+      <p>플레이할 이야기를 선택하세요.</p>
+      <div class="story-choices">
+        <button data-story-key="storyA">A: 두근두근! 스쿨 라이프</button>
+        <button data-story-key="storyB">B: 미스터리한 저택의 비밀</button>
+      </div>
+    </div>
+
+    <div id="game-container" class="screen hidden">
+      <div id="background-layer"></div>
+
+      <img id="character-image" src="" alt="Character Image" class="hidden" />
+
+      <div id="dialogue-box">
+        <span id="speaker-name"></span>
+        <p id="dialogue-text"></p>
+      </div>
+
+      <div id="choices-container"></div>
+    </div>
+
+    <script src="engine.js"></script>
+    <script src="storyA.js"></script>
+    <script src="storyB.js"></script>
+  </body>
+</html>
